@@ -1,0 +1,13 @@
+services:
+  vision-engine:
+    build: .
+    image: sentry-vision:v1
+    container_name: sentry_vision_container
+    ports:
+      - "5000:5000/udp"
+      - "5001:5001/udp"
+    environment:
+      - ROS_DOMAIN_ID=42
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
