@@ -1,9 +1,9 @@
-# SentryVision: Real-Time Target Tracking
+# Real-Time Target Tracking
 
-A high-performance Computer Vision system built for embedded environments. This project utilizes a dual-pipeline GStreamer architecture to perform real-time "hot-spot" detection on video streams, bridging a camera into a Dockerized ROS 2 environment for analysis.
+This project utilizes a dual-pipeline GStreamer architecture to perform real-time "hot-spot" detection on video streams, bridging a camera into a Dockerized ROS 2 environment for analysis.
 
 ## Demo
-![Target Tracking](demo.gif)
+<img src="demo.gif" width="400" alt="Sentry Target Tracking Demo">
 
 ## 🚀 System Architecture
 
